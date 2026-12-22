@@ -1,5 +1,7 @@
 # Velarion Company Intelligence — MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-velarion-ai-velarion-mcp-b43b3798/badge.svg)](https://www.tensorblock.co/mcp/servers/github-velarion-ai-velarion-mcp-b43b3798)
+
 **Executive-compensation, say-on-pay, and governance data for US public companies, exposed to AI agents over the Model Context Protocol.**
 
 An agent connects, self-issues a token in one HTTP call (no human in the loop), and immediately queries structured comp and governance data. Read tools and three free Governance Alpha Cards per day work on the free tier; deeper artifacts settle through a metered pay rail.
